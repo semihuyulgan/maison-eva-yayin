@@ -2611,7 +2611,9 @@
   "gorseller": [
    "medya/paket-gunluk/2026-11-30-hc.jpg"
   ],
-  "durum": "isleniyor"
+  "durum": "yayinda",
+  "medya_id": "17945993931099754",
+  "yayin_zamani": "2026-11-30T13:32:16.939396+00:00"
  },
  {
   "id": "2026-11-30-carousel",
