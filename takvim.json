@@ -3172,5 +3172,17 @@
   "durum": "yayinda",
   "medya_id": "18658704622000716",
   "yayin_zamani": "2027-01-01T17:04:08.106272+00:00"
+ },
+ {
+  "id": "2027-01-02-karisik",
+  "tur": "reels",
+  "tema": "karisik",
+  "gorseller": [
+   "medya/paket-reels/2027-01-02-karisik.mp4"
+  ],
+  "zaman": "2027-01-02T20:00:00+03:00",
+  "aciklama": "Doğum günü yapmamak için bahane mi arıyorsun? 😅\n\nMaison Eva'da tek fiyat, her şey dahil: mekan, süsleme, masa, sandalye.\nTarihini DM'den yaz, bakalım.\n\n📍 Meriç, Bornova\n📞 0534 685 01 57\n\n#bornovadavetevi #izmirdavetevi #izmirorganizasyon",
+  "kapak_ms": 1220,
+  "durum": "hazir"
  }
 ]
